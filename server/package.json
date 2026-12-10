@@ -67,7 +67,7 @@
     "telegram": "^2.26.22",
     "undici": "^8.10.2",
     "web-push": "^3.6.7",
-    "ws": "^8.21.3"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "^5.0.0",
